@@ -1,0 +1,14 @@
+Proiect 4: Remote Administration Tool
+
+Limbaj programare: C#
+Conexiunea: prin socket, dar va trebui să creezi un protocol de comunicare
+[TIP MESAJ - 4 octeți] + [LUNGIME DATE - 4 octeți] + [DATELE EFECTIVE - N octeți]
+
+TIP MESAJ: (1) comandă text, (2) screenshot, (3) frame video
+DATE: byte[]
+
+
+
+O să vreau să existe o listă cu adrese trecute la care m-am înregistrat, deci o să am nevoie de o bază de date în care să le salvez -> sql
+
+De asemenea, trebuie să te asiguri că Firewall-ul de pe PC-ul Server permite conexiuni pe portul 8080. Când rulezi serverul, Windows te va întreba probabil dacă vrei să permiți accesul. Bifează ambele căsuțe (rețele private și publice) și apasă "Allow access".
